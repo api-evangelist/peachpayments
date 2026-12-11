@@ -101,7 +101,33 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Peachpayments Agentic Access](https://apis.io/agentic-access/peachpayments/peachpayments-agentic-access/)
+- [Peach Payments Agentic Access](https://apis.io/agentic-access/peachpayments/peachpayments-agentic-access/)
+
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [BankAccountVerifyRequest](https://apis.io/schemas/peachpayments/peachpayments-bank-account-verify-request/)
+- [CheckoutRequest](https://apis.io/schemas/peachpayments/peachpayments-checkout-request/)
+- [CheckoutResponse](https://apis.io/schemas/peachpayments/peachpayments-checkout-response/)
+- [CheckoutStatusResponse](https://apis.io/schemas/peachpayments/peachpayments-checkout-status-response/)
+- [MerchantSpecsRequest](https://apis.io/schemas/peachpayments/peachpayments-merchant-specs-request/)
+- [MerchantSpecsResponse](https://apis.io/schemas/peachpayments/peachpayments-merchant-specs-response/)
+- [OAuthTokenRequest](https://apis.io/schemas/peachpayments/peachpayments-oauth-token-request/)
+- [OAuthTokenResponse](https://apis.io/schemas/peachpayments/peachpayments-oauth-token-response/)
+- [PaymentLinkRequest](https://apis.io/schemas/peachpayments/peachpayments-payment-link-request/)
+- [PaymentLinkResponse](https://apis.io/schemas/peachpayments/peachpayments-payment-link-response/)
+- [PaymentRequest](https://apis.io/schemas/peachpayments/peachpayments-payment-request/)
+- [PaymentResponse](https://apis.io/schemas/peachpayments/peachpayments-payment-response/)
+- [PayoutRequest](https://apis.io/schemas/peachpayments/peachpayments-payout-request/)
+- [PayoutResponse](https://apis.io/schemas/peachpayments/peachpayments-payout-response/)
+- [ReconciliationResponse](https://apis.io/schemas/peachpayments/peachpayments-reconciliation-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Peachpayments Context](https://apis.io/jsonld/peachpayments/peachpayments-context/)
 
 #### Collections (12)
 
@@ -120,50 +146,64 @@ Postman and Open Collection request collections.
 - [Peach Payments Authentication Payouts API](https://apis.io/collections/peachpayments/postman-peachpayments-payouts-api/)
 - [Peach Payments Authentication Reconciliation API](https://apis.io/collections/peachpayments/postman-peachpayments-reconciliation-api/)
 
-#### Overlays (1)
+#### Overlays (7)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Peachpayments Openapi Overlay](https://apis.io/overlays/peachpayments/peachpayments-openapi-overlay/)
+- [Peach Payments Authentication Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-authentication-api-phrasing-overlay/)
+- [Peach Payments Checkout Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-checkout-api-phrasing-overlay/)
+- [Peach Payments Openapi Overlay](https://apis.io/overlays/peachpayments/peachpayments-openapi-overlay/)
+- [Peach Payments Payment Links Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-payment-links-api-phrasing-overlay/)
+- [Peach Payments Payments Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-payments-api-phrasing-overlay/)
+- [Peach Payments Payouts Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-payouts-api-phrasing-overlay/)
+- [Peach Payments Reconciliation Api Phrasing Overlay](https://apis.io/overlays/peachpayments/peachpayments-reconciliation-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Peach Payments API Rules](https://apis.io/rules/peachpayments/peachpayments-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Peachpayments Authentication](https://apis.io/security/peachpayments/peachpayments-authentication/)
-- [Peachpayments Domain Security](https://apis.io/security/peachpayments/peachpayments-domain-security/)
-- [Peachpayments Trust Center](https://apis.io/security/peachpayments/peachpayments-trust-center/)
-- [Peachpayments Vulnerability Disclosure](https://apis.io/security/peachpayments/peachpayments-vulnerability-disclosure/)
+- [Peach Payments Authentication](https://apis.io/security/peachpayments/peachpayments-authentication/)
+- [Peach Payments Domain Security](https://apis.io/security/peachpayments/peachpayments-domain-security/)
+- [Peach Payments Trust Center](https://apis.io/security/peachpayments/peachpayments-trust-center/)
+- [Peach Payments Vulnerability Disclosure](https://apis.io/security/peachpayments/peachpayments-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Peachpayments Plans Pricing](https://apis.io/plans/peachpayments/peachpayments-plans-pricing/)
+- [Peach Payments Plans Pricing](https://apis.io/plans/peachpayments/peachpayments-plans-pricing/)
+- [Peach Payments Price Estimates](https://apis.io/plans/peachpayments/peachpayments-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Peachpayments Rate Limits](https://apis.io/rate-limits/peachpayments/peachpayments-rate-limits/)
+- [Peach Payments Rate Limits](https://apis.io/rate-limits/peachpayments/peachpayments-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Peachpayments Finops](https://apis.io/finops/peachpayments/peachpayments-finops/)
+- [Peach Payments Finops](https://apis.io/finops/peachpayments/peachpayments-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.peachpayments.com/)
+- [Website](https://www.peachpayments.com)
 - [Documentation](https://developer.peachpayments.com/)
 - [Getting started](https://developer.peachpayments.com/docs/product-portfolio-overview)
 - [API reference](https://developer.peachpayments.com/reference)
 - [Pricing](https://www.peachpayments.com/fees)
 - [Sign up](https://www.peachpayments.com/get-started)
 - [Support](https://www.peachpayments.com/contact)
+- [Changelog](https://developer.peachpayments.com/changelog)
 - [Blog](https://www.peachpayments.com/scale)
 - [Terms of service](https://www.peachpayments.com/legal)
 - [Privacy policy](https://www.peachpayments.com/legal)
@@ -171,18 +211,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 67.2** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 56.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 55.3 |
-| Developer ergonomics | 56.5 |
-| Access clarity | 65.8 |
+| Contract quality | 57.6 |
+| Contract governance | 31.8 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 75.6 |
+| Access clarity | 85.1 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 30.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -193,9 +233,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -207,6 +247,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 44.6** — Payments
 
